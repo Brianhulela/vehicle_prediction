@@ -1,0 +1,8 @@
+numpy
+torch
+torchvision>=0.16
+torchaudio
+opencv-python
+pillow
+matplotlib
+scikit-learn
